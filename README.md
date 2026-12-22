@@ -26,10 +26,10 @@ Observation: Sky = **Cloudy**
 ## How to Run
 
 ```
-python weather_bayes.py
+python3 weather_bayes.py
 ```
 
-No extra libraries are needed.
+No extra libraries are needed. Run the tests with `python3 -m unittest`.
 
 ## Output
 
